@@ -27,7 +27,7 @@ export default function CookiePolicyPage() {
 
         <h2>2. Hvordan bruger vi cookies?</h2>
         <p>Hjemmesiden er indrettet til kun at bruge nødvendige cookies til administration og sikkerhed. Den almindelige offentlige del af hjemmesiden kræver ikke login. Vi har ikke integreret cookies til annoncering, profilering eller besøgsstatistik i hjemmesidens kode.</p>
-        <p>Derfor er der ikke et samtykkebanner til valg af statistik- eller markedsføringscookies. Hvis sådanne cookies senere tilføjes, skal denne politik og samtykkeløsningen opdateres, inden de tages i brug.</p>
+        <p>Du bliver derfor ikke bedt om at give samtykke til statistik- eller markedsføringscookies.</p>
 
         <h2>3. Nødvendige cookies</h2>
         <div className="legal-page__cookie">
