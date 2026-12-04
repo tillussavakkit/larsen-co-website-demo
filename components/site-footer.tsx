@@ -41,7 +41,14 @@ export async function SiteFooter() {
 
       <div className="site-footer__bottom shell">
         <span>© {year} {content['global.company.name']}</span>
+        <nav className="site-footer__legal" aria-label="Juridisk information">
+          <Link href="/privatlivspolitik">Privatlivspolitik</Link>
+          <Link href="/cookies">Cookies</Link>
+        </nav>
         <span>{content['global.footer.location']}</span>
+        <a className="site-footer__credit" href="https://bbdigital.gl/" target="_blank" rel="noopener noreferrer">
+          Made by <strong>BB Digital</strong>
+        </a>
       </div>
     </footer>
   );

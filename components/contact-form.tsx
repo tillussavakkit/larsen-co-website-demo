@@ -1,6 +1,7 @@
 'use client';
 
 import { FormEvent, useState } from 'react';
+import Link from 'next/link';
 
 type FormStatus =
   | 'idle'
@@ -160,6 +161,11 @@ export function ContactForm({ phone }: { phone: string }) {
           />
         </div>
       </div>
+
+      <p className="contact-form__privacy">
+        Vi bruger dine oplysninger til at behandle og besvare din henvendelse. Læs vores{' '}
+        <Link href="/privatlivspolitik">privatlivspolitik</Link>.
+      </p>
 
       <div className="form-submit">
         <button

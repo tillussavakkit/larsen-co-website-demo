@@ -13,6 +13,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/projekter',
     '/nyheder',
     '/kontakt',
+    '/privatlivspolitik',
+    '/cookies',
   ].map((path, index) => ({
     url: `${siteUrl}${path}`,
     lastModified: new Date(),
